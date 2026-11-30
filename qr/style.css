@@ -1,0 +1,13 @@
+:root { --black: #0b0b0b; --gold: #f5c542; --yellow: #f2c230; --cream: #f4ede0; --muted: #a49c8d; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: var(--black); color: var(--cream); font: 400 17px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; }
+main { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 32px 16px; text-align: center; }
+h1 { margin: 0; font: 500 clamp(56px, 16vw, 112px)/1 Georgia, 'Times New Roman', serif; color: var(--gold); letter-spacing: 0.04em; }
+p { margin: 0; color: var(--muted); max-width: 32ch; }
+.links { display: flex; flex-direction: column; gap: 12px; width: min(100%, 320px); margin-top: 12px; }
+.btn { display: block; background: var(--black); color: var(--gold); border: 1px solid var(--gold); font: 600 14px system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; padding: 16px 28px; border-radius: 999px; transition: scale 150ms ease-out, background 200ms ease-out; }
+.btn:active { scale: 0.97; }
+.btn.primary { background: var(--yellow); color: #161412; border-color: var(--yellow); }
+.btn:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+@media (hover: hover) { .btn:hover { background: #1b1912; } .btn.primary:hover { background: var(--gold); } }
